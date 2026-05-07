@@ -1,7 +1,8 @@
 {
   "expo": {
     "name": "prayer-app",
-    "slug": "prayer-app",
+    "slug": "prayful",
+    "scheme": "prayerapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -25,6 +26,26 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "apiBaseUrl": "https://api.example.com",
+      "supabaseUrl": "",
+      "supabaseAnonKey": "",
+      "googleIosClientId": "",
+      "googleAndroidClientId": "",
+      "googleWebClientId": "",
+      "vipSpringLaunch": false,
+      "router": {},
+      "eas": {
+        "projectId": "e87342f8-7d73-4aff-8462-22bc3ba882d7"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      "expo-web-browser",
+      "expo-apple-authentication"
+    ],
+    "owner": "jtayl47"
   }
 }

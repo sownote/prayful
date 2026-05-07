@@ -1,0 +1,22 @@
+---
+description: Enforce modular architecture with KISS and SRP
+alwaysApply: true
+---
+
+# Architecture Standards
+
+- Keep implementation simple (KISS): solve current requirements only.
+- Apply SRP: each function/component owns one responsibility.
+- Place all app code in `src/`; keep root for tooling and config.
+- Organize domain logic in `src/features/<feature-name>/`.
+- Reuse UI atoms from `src/components/` before introducing new patterns.
+- Put shared logic in `src/hooks/` and design tokens in `src/theme/`.
+
+## Good Example
+
+```tsx
+// Good: UI component only handles rendering + interaction.
+export function PrimaryButton({ label, onPress }: Props) {
+  return <Pressable onPress={onPress}><Text>{label}</Text></Pressable>;
+}
+```

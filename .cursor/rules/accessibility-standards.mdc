@@ -1,0 +1,20 @@
+---
+description: Enforce accessible React Native UI patterns
+alwaysApply: true
+---
+
+# Accessibility Standards
+
+- Prefer semantic components (`Pressable`, `TextInput`, etc.) over generic `View` touch handlers.
+- Always provide accessibility metadata (`accessibilityRole`, labels, hints where needed).
+- Use theme colors that maintain readable contrast for text and interactive controls.
+- Build layouts that tolerate dynamic text sizes; avoid fixed-height text containers.
+- Keep controls comfortably tappable (target min 44x44).
+
+## Good Example
+
+```tsx
+<Pressable accessibilityRole="button" accessibilityLabel="Start prayer" onPress={onPress}>
+  <Text>Start prayer</Text>
+</Pressable>
+```
